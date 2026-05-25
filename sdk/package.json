@@ -1,0 +1,29 @@
+{
+  "name": "logging-system-sdk",
+  "version": "1.0.0",
+  "description": "Server SDK for sending logs to the logging system backend",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "type": "commonjs",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node -e \"const sdk = require('./index'); console.log(typeof sdk.init, typeof sdk.log)\""
+  },
+  "keywords": [
+    "logging",
+    "sdk",
+    "nodejs",
+    "express",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  }
+}
